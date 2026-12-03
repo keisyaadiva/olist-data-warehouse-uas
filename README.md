@@ -75,9 +75,6 @@ Panduan pembuatan dashboard dapat dilihat pada [`08_ml/10_panduan_looker_studio.
 - Dashboard Olist E-Commerce (penjualan): [ISI LINK]
 - Risiko Ulasan Buruk (prediksi): [ISI LINK]
 
-## Video rekaman (opsional)
-
-[ISI LINK GOOGLE DRIVE]
 
 ## Anggota kelompok
 
