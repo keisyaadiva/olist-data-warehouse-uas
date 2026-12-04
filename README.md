@@ -72,8 +72,8 @@ ROC AUC 0,654.
 
 Panduan pembuatan dashboard dapat dilihat pada [`08_ml/10_panduan_looker_studio.md`](./08_ml/10_panduan_looker_studio.md).
 
-- Dashboard Olist E-Commerce (penjualan): [ISI LINK]
-- Risiko Ulasan Buruk (prediksi): [ISI LINK]
+- Dashboard Olist E-Commerce (penjualan): https://datastudio.google.com/reporting/32d31cb7-4db5-45a4-9264-c9c41cfc5631
+- Risiko Ulasan Buruk (prediksi): https://datastudio.google.com/reporting/9ce8e413-6e00-4aa1-987a-830fa99a45fb
 
 
 ## Anggota kelompok
